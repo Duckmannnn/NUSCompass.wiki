@@ -14,10 +14,12 @@ Hiện hướng dẫn từng bước
 <hr>
 <h2>👥 Team</h2>
 
-Người | Role | Phụ trách
--- | -- | --
-Minh | Logic + Backend-ngầm | A* algorithm, graph.json, App.jsx, deploy
-Tuấn | UI + SVG | SearchBar, FloorMap, StepPanel, CSS
+## Team
+
+| Người | Role | Phụ trách |
+|---|---|---|
+| Minh | Logic + Integration + Deploy | A* algorithm, graph.json, rooms.json, App.jsx, GitHub/Vercel |
+| Tuấn | UI + SVG | SearchBar, FloorMap, StepPanel, FloorSelector, CSS, map assets |
 
 
 <hr>
